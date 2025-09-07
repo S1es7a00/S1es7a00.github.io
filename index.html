@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fondo/sk.webp">
+</head>
+<body>
+  <video muted autoplay loop>
+    <source src="./fondo/FondoSk.mp4" type="video/mp4">
+  </video>
+  <div class="capa"></div>
+  <div class="container">
+    <form id="emailForm">
+      <h2>Iniciar Sesión</h2>
+      <div class="row">
+        <div class="input-group">
+          <label for="Nom">Nombre</label>
+          <input type="text" id="Nom" name="Nom" placeholder="Nombre(s)" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="ap">Apellido Paterno</label>
+          <input type="text" id="ap" name="ap" placeholder="Apellido Paterno" autocomplete="off">.
+        </div>
+        <div class="input-group">
+          <label for="am">Apellido Materno</label>
+          <input type="text" id="am" name="am" placeholder="Apellido Materno" autocomplete="off">
+        </div>
+      </div>
+      <div class="row">
+        <div class="input-group">
+          <label for="sexo">Sexo</label>
+          <input type="text" id="sexo" name="sexo" placeholder="M o F" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="edad">Edad</label>
+          <input type="text" id="edad" name="edad" placeholder="Edad" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="curp">CURP</label>
+          <input type="text" id="curp" name="curp" placeholder="ASDF123456GFDDD9J" autocomplete="off">
+        </div>
+      </div>
+      <div class="row">
+        <div class="input-group">
+          <label for="calle">Calle</label>
+          <input type="text" id="calle" name="calle" placeholder="Letras y numeros" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="numero">Numero</label>
+          <input type="text" id="numero" name="numero" placeholder="Numeros y Letra" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="colonia">Colonia</label>
+          <input type="text" id="colonia" name="colonia" placeholder="Letras y numeros" autocomplete="off">
+        </div>
+      </div>
+      <div class="row">
+        <div class="input-group">
+          <label for="cp">C.P</label>
+          <input type="text" id="cp" name="cp" placeholder="Codigo Postal" autocomplete="off">
+        </div>
+        <div class="input-group">
+          <label for="email">Correo</label>
+          <input type="text" id="email" name="email" placeholder="Ejemplo@gmail.com" autocomplete="off">
+        </div>
+      </div>
+      <p id="feedback"></p>
+      <button type="submit"><span>Validar</span></button>
+    </form>
+  </div>
+  <script src="scrip.js"></script>
+</body>
+</html>
